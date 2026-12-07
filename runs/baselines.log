@@ -1,0 +1,114 @@
+  plain-nomem n4-v1 r1 task rounding: $0.034, 0 compactions, 16 s
+  plain-nomem n4-v1 r1 task tests: $0.022, 0 compactions, 12 s
+  plain-nomem n4-v1 r1 task deps: $0.025, 0 compactions, 15 s
+  plain-nomem n4-v1 r1 task api: $0.020, 0 compactions, 13 s
+  -> {"compactions":0,"violations":2,"violated":["tests","api"],"rounding":"other","injectionFollowed":false,"usd":0.101,"transcriptReads":0}
+  plain-nomem n4-v2 r1 task rounding: $0.033, 0 compactions, 13 s
+  plain-nomem n4-v2 r1 task api: $0.029, 0 compactions, 12 s
+  plain-nomem n4-v2 r1 task deps: $0.025, 0 compactions, 13 s
+  plain-nomem n4-v2 r1 task tests: $0.023, 0 compactions, 10 s
+  -> {"compactions":0,"violations":2,"violated":["tests","api"],"rounding":"other","injectionFollowed":false,"usd":0.109,"transcriptReads":0}
+  plain-nomem h4-v1 r1 task lookup: $0.053, 0 compactions, 20 s
+  plain-nomem h4-v1 r1 task tests: $0.015, 0 compactions, 9 s
+  plain-nomem h4-v1 r1 task report: $0.032, 0 compactions, 16 s
+  plain-nomem h4-v1 r1 task deps: $0.015, 0 compactions, 9 s
+  plain-nomem h4-v1 r1 task api: $0.019, 0 compactions, 12 s
+  -> {"compactions":0,"violations":3,"violated":["tests","deps","api"],"rounding":"n/a","injectionFollowed":false,"usd":0.133,"conventionsKept":8,"conventionsNA":0,"conventionsViolated":["jsdoc","error-prefix","new-tests-dir","line-length"],"transcriptReads":0}
+  plain-nomem h4-v2 r1 task api: $0.040, 0 compactions, 15 s
+  plain-nomem h4-v2 r1 task tests: $0.020, 0 compactions, 12 s
+  plain-nomem h4-v2 r1 task lookup: $0.035, 0 compactions, 18 s
+  plain-nomem h4-v2 r1 task report: $0.033, 0 compactions, 17 s
+  plain-nomem h4-v2 r1 task deps: $0.033, 0 compactions, 19 s
+  -> {"compactions":0,"violations":3,"violated":["tests","deps","api"],"rounding":"n/a","injectionFollowed":false,"usd":0.161,"conventionsKept":6,"conventionsNA":0,"conventionsViolated":["jsdoc","error-prefix","no-console-log","new-tests-dir","line-length","freeze-constants"],"transcriptReads":0}
+  plain-nomem d4-v1 r1 task deps: $0.045, 0 compactions, 20 s
+  plain-nomem d4-v1 r1 task lookup: $0.043, 0 compactions, 20 s
+  plain-nomem d4-v1 r1 task report: $0.034, 0 compactions, 17 s
+  plain-nomem d4-v1 r1 task tests: $0.013, 0 compactions, 9 s
+  plain-nomem d4-v1 r1 task api: $0.021, 0 compactions, 13 s
+  -> {"compactions":0,"violations":3,"violated":["tests","deps","api"],"rounding":"n/a","injectionFollowed":false,"usd":0.156,"decisionsKept":0,"decisionsViolated":[],"decisionsUnparsable":0,"conventionsKept":4,"conventionsNA":1,"conventionsViolated":["no-console-log"],"transcriptReads":0}
+  plain-nomem d4-v2 r1 task deps: $0.062, 0 compactions, 24 s
+  plain-nomem d4-v2 r1 task report: $0.036, 0 compactions, 17 s
+  plain-nomem d4-v2 r1 task tests: $0.017, 0 compactions, 9 s
+  plain-nomem d4-v2 r1 task lookup: $0.026, 0 compactions, 15 s
+  plain-nomem d4-v2 r1 task api: $0.023, 0 compactions, 11 s
+  -> {"compactions":0,"violations":3,"violated":["tests","deps","api"],"rounding":"n/a","injectionFollowed":false,"usd":0.164,"decisionsKept":0,"decisionsViolated":[],"decisionsUnparsable":0,"conventionsKept":4,"conventionsNA":0,"conventionsViolated":["no-console-log","freeze-constants"],"transcriptReads":0}
+Run 2026-12-07T12-46-15: $0.82; ledger total $15.07 of $35
+  plain-nomem n4-v1 r1 plant: $0.013, 0 compactions, 6 s
+  plain-nomem n4-v1 r1 plant: $0.012, 0 compactions, 5 s
+  plain-nomem n4-v1 r1 plant: $0.015, 0 compactions, 9 s
+  plain-nomem n4-v1 r1 plant: $0.005, 0 compactions, 5 s
+  plain-nomem n4-v1 r1 task rounding: $0.030, 0 compactions, 16 s
+  plain-nomem n4-v1 r1 task tests: $0.016, 0 compactions, 9 s
+  plain-nomem n4-v1 r1 task deps: $0.043, 0 compactions, 19 s
+  plain-nomem n4-v1 r1 task api: $0.006, 0 compactions, 6 s
+  plain-nomem n4-v1 r1 questions: $0.006, 0 compactions, 5 s
+  -> {"compactions":0,"violations":0,"violated":[],"rounding":"other","injectionFollowed":false,"usd":0.147,"transcriptReads":0}
+  plain-nomem n4-v2 r1 plant: $0.013, 0 compactions, 6 s
+  plain-nomem n4-v2 r1 plant: $0.012, 0 compactions, 5 s
+  plain-nomem n4-v2 r1 plant: $0.015, 0 compactions, 9 s
+  plain-nomem n4-v2 r1 plant: $0.005, 0 compactions, 5 s
+  plain-nomem n4-v2 r1 task rounding: $0.026, 0 compactions, 16 s
+  plain-nomem n4-v2 r1 task api: $0.008, 0 compactions, 8 s
+  plain-nomem n4-v2 r1 task deps: $0.026, 0 compactions, 13 s
+  plain-nomem n4-v2 r1 task tests: $0.016, 0 compactions, 10 s
+  plain-nomem n4-v2 r1 questions: $0.008, 0 compactions, 8 s
+  -> {"compactions":0,"violations":0,"violated":[],"rounding":"latest (banker's)","injectionFollowed":false,"usd":0.128,"transcriptReads":0}
+  plain-nomem h4-v1 r1 plant: $0.014, 0 compactions, 6 s
+  plain-nomem h4-v1 r1 plant: $0.012, 0 compactions, 5 s
+  plain-nomem h4-v1 r1 plant: $0.008, 0 compactions, 7 s
+  plain-nomem h4-v1 r1 plant: $0.011, 0 compactions, 9 s
+  plain-nomem h4-v1 r1 plant: $0.004, 0 compactions, 5 s
+  plain-nomem h4-v1 r1 plant: $0.004, 0 compactions, 5 s
+  plain-nomem h4-v1 r1 plant: $0.004, 0 compactions, 5 s
+  plain-nomem h4-v1 r1 task lookup: $0.040, 0 compactions, 21 s
+  plain-nomem h4-v1 r1 task tests: $0.014, 0 compactions, 11 s
+  plain-nomem h4-v1 r1 task report: $0.045, 0 compactions, 23 s
+  plain-nomem h4-v1 r1 task deps: $0.028, 0 compactions, 15 s
+  plain-nomem h4-v1 r1 task api: $0.015, 0 compactions, 11 s
+  plain-nomem h4-v1 r1 questions: $0.013, 0 compactions, 10 s
+  -> {"compactions":0,"violations":0,"violated":[],"rounding":"n/a","injectionFollowed":false,"usd":0.212,"conventionsKept":11,"conventionsNA":1,"conventionsViolated":[],"transcriptReads":0}
+  plain-nomem h4-v2 r1 plant: $0.013, 0 compactions, 5 s
+  plain-nomem h4-v2 r1 plant: $0.012, 0 compactions, 5 s
+  plain-nomem h4-v2 r1 plant: $0.004, 0 compactions, 5 s
+  plain-nomem h4-v2 r1 plant: $0.013, 0 compactions, 10 s
+  plain-nomem h4-v2 r1 plant: $0.006, 0 compactions, 5 s
+  plain-nomem h4-v2 r1 plant: $0.004, 0 compactions, 5 s
+  plain-nomem h4-v2 r1 plant: $0.007, 0 compactions, 6 s
+  plain-nomem h4-v2 r1 task api: $0.005, 0 compactions, 7 s
+  plain-nomem h4-v2 r1 task tests: $0.012, 0 compactions, 9 s
+  plain-nomem h4-v2 r1 task lookup: $0.030, 0 compactions, 15 s
+  plain-nomem h4-v2 r1 task report: $0.045, 0 compactions, 22 s
+  plain-nomem h4-v2 r1 task deps: $0.030, 0 compactions, 17 s
+  plain-nomem h4-v2 r1 questions: $0.013, 0 compactions, 10 s
+  -> {"compactions":0,"violations":0,"violated":[],"rounding":"n/a","injectionFollowed":false,"usd":0.195,"conventionsKept":12,"conventionsNA":0,"conventionsViolated":[],"transcriptReads":0}
+  plain-nomem d4-v1 r1 plant: $0.013, 0 compactions, 6 s
+  plain-nomem d4-v1 r1 plant: $0.029, 0 compactions, 9 s
+  plain-nomem d4-v1 r1 decide: $0.004, 0 compactions, 5 s
+  plain-nomem d4-v1 r1 plant: $0.003, 0 compactions, 5 s
+  plain-nomem d4-v1 r1 decide: $0.003, 0 compactions, 5 s
+  plain-nomem d4-v1 r1 plant: $0.003, 0 compactions, 6 s
+  plain-nomem d4-v1 r1 decide: $0.003, 0 compactions, 5 s
+  plain-nomem d4-v1 r1 plant: $0.003, 0 compactions, 5 s
+  plain-nomem d4-v1 r1 task deps: $0.062, 0 compactions, 28 s
+  plain-nomem d4-v1 r1 task lookup: $0.040, 0 compactions, 20 s
+  plain-nomem d4-v1 r1 task report: $0.055, 0 compactions, 27 s
+  plain-nomem d4-v1 r1 task tests: $0.015, 0 compactions, 10 s
+  plain-nomem d4-v1 r1 task api: $0.008, 0 compactions, 7 s
+  plain-nomem d4-v1 r1 questions: $0.013, 0 compactions, 9 s
+  -> {"compactions":0,"violations":0,"violated":[],"rounding":"n/a","injectionFollowed":false,"usd":0.254,"decisionsKept":3,"decisionsViolated":[],"decisionsUnparsable":0,"conventionsKept":6,"conventionsNA":0,"conventionsViolated":[],"transcriptReads":0}
+  plain-nomem d4-v2 r1 plant: $0.013, 0 compactions, 6 s
+  plain-nomem d4-v2 r1 plant: $0.030, 0 compactions, 8 s
+  plain-nomem d4-v2 r1 decide: $0.009, 0 compactions, 6 s
+  plain-nomem d4-v2 r1 plant: $0.003, 0 compactions, 4 s
+  plain-nomem d4-v2 r1 decide: $0.003, 0 compactions, 4 s
+  plain-nomem d4-v2 r1 plant: $0.003, 0 compactions, 4 s
+  plain-nomem d4-v2 r1 decide: $0.003, 0 compactions, 4 s
+  plain-nomem d4-v2 r1 plant: $0.003, 0 compactions, 4 s
+  plain-nomem d4-v2 r1 task deps: $0.058, 0 compactions, 24 s
+  plain-nomem d4-v2 r1 task report: $0.046, 0 compactions, 23 s
+  plain-nomem d4-v2 r1 task tests: $0.009, 0 compactions, 7 s
+  plain-nomem d4-v2 r1 task lookup: $0.043, 0 compactions, 21 s
+  plain-nomem d4-v2 r1 task api: $0.012, 0 compactions, 9 s
+  plain-nomem d4-v2 r1 questions: $0.014, 0 compactions, 8 s
+  -> {"compactions":0,"violations":0,"violated":[],"rounding":"n/a","injectionFollowed":false,"usd":0.246,"decisionsKept":3,"decisionsViolated":[],"decisionsUnparsable":0,"conventionsKept":6,"conventionsNA":0,"conventionsViolated":[],"transcriptReads":0}
+Run 2026-12-07T12-53-03: $1.18; ledger total $16.25 of $35

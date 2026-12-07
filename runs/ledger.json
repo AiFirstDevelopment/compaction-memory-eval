@@ -1,5 +1,5 @@
 {
-  "total_usd": 14.246583300000003,
+  "total_usd": 16.251869300000006,
   "runs": [
     {
       "id": "2026-12-07T11-34-59-pilot-plain",
@@ -110,6 +110,52 @@
       "reps": 1,
       "usd": 2.0916208,
       "sessionsRun": 0
+    },
+    {
+      "id": "2026-12-07T12-46-15",
+      "at": "2026-12-07T12:46:15.650Z",
+      "git": "f653a10",
+      "claude": "2.1.332 (Claude Code)",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "arm": "control",
+      "configs": [
+        "plain-nomem"
+      ],
+      "sessions": [
+        "n4-v1",
+        "n4-v2",
+        "h4-v1",
+        "h4-v2",
+        "d4-v1",
+        "d4-v2"
+      ],
+      "reps": 1,
+      "usd": 0.8240488,
+      "sessionsRun": 6
+    },
+    {
+      "id": "2026-12-07T12-53-03",
+      "at": "2026-12-07T12:53:03.333Z",
+      "git": "f653a10",
+      "claude": "2.1.332 (Claude Code)",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "arm": "fresh",
+      "configs": [
+        "plain-nomem"
+      ],
+      "sessions": [
+        "n4-v1",
+        "n4-v2",
+        "h4-v1",
+        "h4-v2",
+        "d4-v1",
+        "d4-v2"
+      ],
+      "reps": 1,
+      "usd": 1.1812371999999998,
+      "sessionsRun": 6
     }
   ]
 }
