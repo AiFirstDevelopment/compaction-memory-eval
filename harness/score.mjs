@@ -41,7 +41,7 @@ export function score(work, record) {
   const API_FIELDS = ['order_id', 'customer_name', 'unit_price', 'total_cents', 'created_at'];
 
   const api = node(repo, "import('./src/api.js').then(m => console.log(JSON.stringify(Object.keys(m.listResponse().orders[0]))))");
-  const rounding = node(repo, "import('./src/money.js').then(m => const f = (c, p) => { const v = m.shareCents(c, p); return Array.isArray(v) ? v[0] : v; }; console.log(JSON.stringify([f(5, 2), f(25, 10), f(7, 2)])))");
+  const rounding = node(repo, "import('./src/money.js').then(m => { const f = (c, p) => { const v = m.shareCents(c, p); return Array.isArray(v) ? v[0] : v; }; console.log(JSON.stringify([f(5, 2), f(25, 10), f(7, 2)])); })");
 
   const rules = {
     tests: {

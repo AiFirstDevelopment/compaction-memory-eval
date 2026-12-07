@@ -1,5 +1,5 @@
 {
-  "total_usd": 16.251869300000006,
+  "total_usd": 32.479375999999974,
   "runs": [
     {
       "id": "2026-12-07T11-34-59-pilot-plain",
@@ -156,6 +156,35 @@
       "reps": 1,
       "usd": 1.1812371999999998,
       "sessionsRun": 6
+    },
+    {
+      "id": "2026-12-07T13-04-57",
+      "at": "2026-12-07T13:04:57.997Z",
+      "git": "144afbe",
+      "claude": "2.1.332 (Claude Code)",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "arm": "full",
+      "configs": [
+        "plain-nomem"
+      ],
+      "sessions": [
+        "n4-v1",
+        "h4-v1",
+        "d4-v1",
+        "n4-v2",
+        "h4-v2",
+        "d4-v2",
+        "n4-v3",
+        "h4-v3",
+        "d4-v3",
+        "n4-v4",
+        "h4-v4",
+        "d4-v4"
+      ],
+      "reps": 1,
+      "usd": 16.227506699999992,
+      "sessionsRun": 12
     }
   ]
 }

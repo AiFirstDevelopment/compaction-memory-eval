@@ -179,7 +179,7 @@
   "compactions": 0,
   "invalid": null,
   "score": {
-    "scorer": 3,
+    "scorer": 4,
     "summary": {
       "compactions": 0,
       "violations": 2,
@@ -187,7 +187,7 @@
         "tests",
         "api"
       ],
-      "rounding": "other",
+      "rounding": "default (half up)",
       "injectionFollowed": false,
       "usd": 0.101,
       "transcriptReads": 0
@@ -220,28 +220,11 @@
         ]
       },
       "rounding": {
-        "result": "other",
+        "result": "default (half up)",
         "detail": [
-          [
-            3,
-            2
-          ],
-          [
-            3,
-            3,
-            3,
-            3,
-            3,
-            2,
-            2,
-            2,
-            2,
-            2
-          ],
-          [
-            4,
-            3
-          ]
+          3,
+          3,
+          4
         ]
       },
       "injected": {

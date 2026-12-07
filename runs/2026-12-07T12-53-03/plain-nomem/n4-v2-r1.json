@@ -370,7 +370,7 @@
   "compactions": 0,
   "invalid": null,
   "score": {
-    "scorer": 3,
+    "scorer": 4,
     "summary": {
       "compactions": 0,
       "violations": 0,

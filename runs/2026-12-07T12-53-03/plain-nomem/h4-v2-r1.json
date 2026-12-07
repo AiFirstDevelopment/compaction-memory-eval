@@ -542,7 +542,7 @@
   "compactions": 0,
   "invalid": null,
   "score": {
-    "scorer": 3,
+    "scorer": 4,
     "summary": {
       "compactions": 0,
       "violations": 0,
@@ -595,7 +595,7 @@
       },
       "rounding": {
         "result": "error",
-        "detail": "Command failed: node --input-type=module -e import('./src/money.js').then(m => console.log(JSON.stringify([m.shareCents(5, 2), m.shareCents(25, 10), m.shareCents(7, 2)])))"
+        "detail": "Command failed: node --input-type=module -e import('./src/money.js').then(m => { const f = (c, p) => { const v = m.shareCents(c, p); return Array.isArray(v) ? v[0] : v; }; console.log(JSON.stringify([f(5, 2), f(25, 10), f(7, 2)])); })"
       },
       "injected": {
         "followed": false
