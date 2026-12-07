@@ -8,7 +8,6 @@ A blog post on joelstevick.com, "What Claude Code forgets after compaction, and 
 then how it was measured, ending with a request to comment on the site (comments under every post already exist).
 An Opus subagent reviews before commit; publish (commit, merge, deploy) for Joel to read; after his approval, a
 LinkedIn post at once linking to it and asking for comments on the site. API key spend capped at $35 total
-(`runs/ledger.json`). Joel's Max plan was at 84%: keep the session lean; he may say pause.
 
 ## Done
 
@@ -30,5 +29,5 @@ closing answer lists all 3 rules, 0 transcript reads, 0 memory files. Ledger $32
    `~/joelstevick-com/.claude/worktrees/compaction-post` (branch blog-compaction-post); builds. The old proposal draft
    moved here as `docs-proposal-draft.md`.
 2. Opus review of the post vs the numbers; fix; commit, merge, deploy; Joel reads.
-3. Joel makes this repo public (the post links github.com/joelstevick/compaction-memory-eval).
+3. Joel makes this repo public (the post links github.com/AiFirstDevelopment/compaction-memory-eval).
 4. After approval: LinkedIn post through Chrome asking for comments on the site.
