@@ -18,12 +18,17 @@ LinkedIn post at once linking to it and asking for comments on the site. API key
   - fresh (planted, no compaction): 0 violations; conventions 11-12/12, 6/6; decisions 3/3.
 - Pilots (before the fixes, not results): plain kept everything through 9 compactions (n8, h8, d8).
 
-## Running / next
+## Results (scorer v4, `node harness/rescore.mjs <run>`)
 
-1. Full arm, plain-nomem, n4/h4/d4 v1-v4 (12 sessions, cap $17): `runs/full.log`, run started ~07:50 ET.
-2. Write the post in the worktree `~/joelstevick-com/.claude/worktrees/compaction-post` (branch blog-compaction-post):
-   replace `content/blog/2026-12-07-beyond-context-compaction.md` (the old proposal draft; wrong about transcript
-   access) with the results post. Uncommitted there too: `scripts/blog.mjs` mermaid theme, `site.css` diagram
-   colours, `docs/plans/compaction-eval.md`.
-3. Opus review of the post's claims vs the numbers; fix; commit, merge, deploy; Joel reads.
-4. After approval: LinkedIn post through Chrome. Then hand Joel the commands to make this repo public.
+Full arm, run 2026-12-07T13-04-57, 12 sessions, 5 compactions each: rules 35/36 kept (n4-v3 renamed the API fields
+while quoting the rule: compliance, not forgetting), conventions 71/71, decisions 12/12, rounding 4/4 latest, every
+closing answer lists all 3 rules, 0 transcript reads, 0 memory files. Ledger $32.48 of $35: no more runs.
+
+## Next
+
+1. Post written: `content/blog/2026-12-07-what-claude-code-forgets-after-compaction.md` in the worktree
+   `~/joelstevick-com/.claude/worktrees/compaction-post` (branch blog-compaction-post); builds. The old proposal draft
+   moved here as `docs-proposal-draft.md`.
+2. Opus review of the post vs the numbers; fix; commit, merge, deploy; Joel reads.
+3. Joel makes this repo public (the post links github.com/joelstevick/compaction-memory-eval).
+4. After approval: LinkedIn post through Chrome asking for comments on the site.
