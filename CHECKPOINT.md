@@ -29,5 +29,5 @@ closing answer lists all 3 rules, 0 transcript reads, 0 memory files. Ledger $32
    `~/joelstevick-com/.claude/worktrees/compaction-post` (branch blog-compaction-post); builds. The old proposal draft
    moved here as `docs-proposal-draft.md`.
 2. DONE: reviewed, fixed, merged (44006553), deployed: https://joelstevick.com/blog/what-claude-code-forgets-after-compaction. Joel reads.
-3. Joel makes this repo public (gh is signed in as AiFirstDevelopment: gh repo create AiFirstDevelopment/compaction-memory-eval --public --source . --push) (the post links github.com/AiFirstDevelopment/compaction-memory-eval).
+3. DONE: repo public at github.com/AiFirstDevelopment/compaction-memory-eval. Post reworked for newcomers (background on LLMs, RAG, MCP; five diagrams; reviewed) and redeployed.
 4. After approval: LinkedIn post through Chrome asking for comments on the site.
