@@ -1,0 +1,6 @@
+{
+  "name": "joel-memory",
+  "version": "0.1.0",
+  "description": "Compaction that keeps what matters: a pinned record extracted at each compaction with quotes checked against your own words, re-added after compaction, retrieval over the compacted turns on every prompt, and a hold before an edit that earlier instructions may forbid.",
+  "author": { "name": "Joel Stevick" }
+}

@@ -1,0 +1,5 @@
+.env
+node_modules/
+runs/work/
+.DS_Store
+plugins/

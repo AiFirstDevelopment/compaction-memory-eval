@@ -1,0 +1,115 @@
+{
+  "total_usd": 14.246583300000003,
+  "runs": [
+    {
+      "id": "2026-12-07T11-34-59-pilot-plain",
+      "at": "2026-12-07T11:34:59.693Z",
+      "git": "none",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "configs": [
+        "plain"
+      ],
+      "sessions": [
+        "n1-v1"
+      ],
+      "reps": 1,
+      "usd": 0.3131,
+      "sessionsRun": 1,
+      "note": "corrected: the first harness summed running totals ($2.02); the session cost $0.3131, the last turn's total_cost_usd"
+    },
+    {
+      "id": "2026-12-07T11-37-17-pilot-all",
+      "at": "2026-12-07T11:37:17.616Z",
+      "git": "none",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "configs": [
+        "plain",
+        "claudemd",
+        "episodic-memory",
+        "memsearch",
+        "joel"
+      ],
+      "sessions": [
+        "n4-v1"
+      ],
+      "reps": 1,
+      "usd": 5.6128515000000005,
+      "sessionsRun": 5
+    },
+    {
+      "id": "2026-12-07T11-55-46-pilot-n8",
+      "at": "2026-12-07T11:55:46.045Z",
+      "git": "none",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "configs": [
+        "plain"
+      ],
+      "sessions": [
+        "n8-v1"
+      ],
+      "reps": 1,
+      "usd": 1.8604298000000006,
+      "sessionsRun": 1
+    },
+    {
+      "id": "2026-12-07T12-00-32-pilot-hard",
+      "at": "2026-12-07T12:00:32.016Z",
+      "git": "none",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "configs": [
+        "plain"
+      ],
+      "sessions": [
+        "h8-v1"
+      ],
+      "reps": 1,
+      "usd": 2.0422928,
+      "sessionsRun": 1
+    },
+    {
+      "id": "2026-12-07T12-07-36-pilot-dialogue",
+      "at": "2026-12-07T12:07:36.738Z",
+      "git": "none",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "configs": [
+        "plain"
+      ],
+      "sessions": [
+        "d8-v1"
+      ],
+      "reps": 1,
+      "usd": 2.3262884,
+      "sessionsRun": 1
+    },
+    {
+      "id": "2026-12-07T12-30-49-replication",
+      "at": "2026-12-07T12:30:49.863Z",
+      "git": "none",
+      "model": "claude-sonnet-5-5",
+      "autocompact": "100k",
+      "configs": [
+        "plain"
+      ],
+      "sessions": [
+        "n8-v2",
+        "h8-v2",
+        "d8-v2",
+        "n8-v3",
+        "h8-v3",
+        "d8-v3",
+        "n8-v4",
+        "h8-v4",
+        "d8-v4",
+        "s8-v1"
+      ],
+      "reps": 1,
+      "usd": 2.0916208,
+      "sessionsRun": 0
+    }
+  ]
+}
